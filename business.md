@@ -8,7 +8,7 @@ Heating and cooling company for homes and small businesses. (Fictional company, 
 - After-hours emergency repair: 24 hours a day by phone, with a $149 after-hours fee
 
 ## Service area
-Boulder, Longmont, Lafayette, Louisville and Broomfield, Colorado. For other towns, the office decides case by case.
+Boulder, Longmont, Lafayette, Louisville and Broomfield, Colorado. For other towns, including Denver, the office decides case by case, so the answer is neither yes nor no: offer to pass on a request.
 
 ## Services and prices
 - Repair: $89 diagnostic visit. The $89 is waived if the customer goes ahead with the repair. The technician gives a written price before starting work.
