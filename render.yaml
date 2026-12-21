@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: ai-chatbot-demo
+    runtime: python
+    plan: free
+    region: virginia
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    healthCheckPath: /
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: LEAD_WEBHOOK_URL
+        sync: false
+      - key: LEAD_WEBHOOK_SECRET
+        sync: false
